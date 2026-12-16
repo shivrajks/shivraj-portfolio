@@ -1,821 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-      name="description"
-      content="Portfolio of Shivraj Sonwane, a Java-focused software engineer from Pune building Spring Boot backends, full-stack applications, SQL systems and software-testing workflows."
-    >
-    <meta name="author" content="Shivraj Sonwane">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://shivraj-portfolio-nine.vercel.app/">
-
-    <meta
-      property="og:title"
-      content="Shivraj Sonwane - Java Backend &amp; Software Engineer"
-    >
-    <meta
-      property="og:description"
-      content="Java backend, full-stack and software-testing portfolio for Shivraj Sonwane in Pune, India."
-    >
-    <meta property="og:type" content="website">
-    <meta
-      property="og:url"
-      content="https://shivraj-portfolio-nine.vercel.app/"
-    >
-    <meta property="og:locale" content="en_IN">
-    <meta name="twitter:card" content="summary">
-    <meta
-      name="twitter:title"
-      content="Shivraj Sonwane - Java Backend &amp; Software Engineer"
-    >
-    <meta
-      name="twitter:description"
-      content="Spring Boot backends, full-stack products, SQL systems and testing workflows."
-    >
-
-    <title>Shivraj Sonwane - Java Backend &amp; Software Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap"
-      rel="stylesheet"
-    >
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <meta name="theme-color" content="#06080f">
-    <link rel="stylesheet" href="css/style.css">
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Shivraj Sonwane",
-        "url": "https://shivraj-portfolio-nine.vercel.app/",
-        "email": "mailto:sonawaneshivrajk@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Pune",
-          "addressRegion": "Maharashtra",
-          "addressCountry": "IN"
-        },
-        "jobTitle": "Java Backend and Software Engineer",
-        "sameAs": [
-          "https://github.com/shivrajks",
-          "https://www.linkedin.com/in/shivraj-sonawane-9437882aa/"
-        ],
-        "knowsAbout": [
-          "Java",
-          "Spring Boot",
-          "REST APIs",
-          "PostgreSQL",
-          "Oracle SQL",
-          "React",
-          "Next.js",
-          "Software Testing",
-          "Selenium",
-          "Postman"
-        ]
-      }
-    </script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
-    <header class="site-header" data-header>
-      <div class="container nav-shell">
-        <a class="brand" href="#home" aria-label="Shivraj Sonwane home">
-          <span class="brand-name">Shivraj Sonwane</span>
-          <span class="brand-role">Software Engineer</span>
-        </a>
-
-        <nav class="desktop-nav" aria-label="Primary navigation">
-          <a href="#work">Work</a>
-          <a href="#about">About</a>
-          <a href="#journey">Journey</a>
-          <a href="#resume">Resume</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
-        <div class="nav-links">
-          <a
-            href="https://github.com/shivrajks"
-            target="_blank"
-            rel="noopener noreferrer"
-            >GitHub</a
-          >
-          <a
-            href="https://www.linkedin.com/in/shivraj-sonawane-9437882aa/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >LinkedIn</a
-          >
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shivraj Sonwane — Java Backend Engineer</title>
+  <meta name="description" content="Explore Shivraj Sonwane’s Java and Spring Boot projects, from a resume analysis platform to payment workflows and a relational finance tracker. Based in Pune, India.">
+  <meta name="theme-color" content="#e5dfd9">
+  <link rel="canonical" href="https://shivraj-portfolio-nine.vercel.app/">
+  <meta property="og:title" content="Shivraj Sonwane — Java Backend Engineer">
+  <meta property="og:description" content="Three projects, two ways to explore. Java, Spring Boot, and SQL in Pune, India.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Inter-400-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script>if(new URLSearchParams(location.search).get('view')==='archive')document.documentElement.dataset.view='archive'</script>
+  <link rel="preload" href="assets/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <script defer src="js/vendor/three.min.js"></script>
+  <script defer src="js/studio.js?v=3"></script>
+  <script defer src="js/main.js?v=3"></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+  <header>
+    <a class="logo" href="#home" aria-label="Shivraj Sonwane home">
+      <svg viewBox="0 0 100 44" aria-hidden="true"><g transform="skewX(-29) translate(24 3)" fill="currentColor"><path id="s" d="M0 37v-9h31v-5H7Q0 23 0 16V7Q0 0 7 0H42V9H11v5h24q7 0 7 7v9q0 7-7 7Z"/><use href="#s" x="30"/></g><path d="M84 24h15v15H84z" fill="var(--hot)"/></svg>
+    </a>
+    <nav class="switch" aria-label="Portfolio view">
+      <a href="?view=bench" data-view="bench"><svg viewBox="0 0 20 20"><rect x="1.5" y="3" width="17" height="14" rx="2"/><path d="M5 10h2l2-4 2 8 2-4h2"/></svg>Test Bench</a>
+      <a href="?view=archive" data-view="archive"><svg viewBox="0 0 20 20"><path d="M2 5h6l2 2h8v10H2zM3 2h7l2 2h5"/></svg>Paper Archive</a>
+    </nav>
+    <nav class="main-nav" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a class="resume" href="assets/Resume.pdf" target="_blank" rel="noopener">Resume <span>↗</span></a></nav>
+  </header>
+  <main>
+    <div class="showcase" id="home">
+      <div class="stage" aria-hidden="true"><canvas id="studio"></canvas><div class="scene-fallback"><span>SS / 01</span><strong>Projects</strong></div></div>
+      <section class="intro" aria-labelledby="name">
+        <div class="hero-text">
+          <p class="role"><i></i>Java Backend Engineer</p>
+          <h1 id="name">Shivraj<span> Sonwane</span></h1>
+          <p class="tagline">I build APIs and the systems behind them.</p>
+          <a href="#work" class="cta">Explore work <span>↘</span></a>
         </div>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          data-menu-toggle
-          aria-expanded="false"
-          aria-controls="mobile-menu"
-          aria-label="Open navigation menu"
-        >
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-
-      <nav
-        class="mobile-nav"
-        id="mobile-menu"
-        data-mobile-menu
-        aria-label="Mobile navigation"
-        hidden
-      >
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#journey">Journey</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
-        <a
-          href="https://github.com/shivrajks"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub</a
-        >
-        <a
-          href="https://www.linkedin.com/in/shivraj-sonawane-9437882aa/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >LinkedIn</a
-        >
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <div class="container hero-grid">
-          <div class="hero-copy" data-reveal>
-            <p class="note-label">
-              Pune, Maharashtra / Open to entry-level roles
-            </p>
-            <h1 id="hero-title">
-              Building dependable software from API to test case.
-            </h1>
-            <p class="hero-summary">
-              I am Shivraj Sonwane, a Java-focused software engineer in Pune. I
-              develop backend systems, full-stack products and testing workflows
-              that make software easier to trust.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#work"
-                >View selected work</a
-              >
-              <a class="button button-secondary" href="#resume">View resume</a>
-              <a
-                class="button button-text"
-                href="mailto:sonawaneshivrajk@gmail.com?subject=Entry-level%20software%20role%20for%20Shivraj%20Sonwane"
-                >Contact me</a
-              >
-            </div>
-          </div>
+        <div class="hero-bottom">
+          <span class="bench-only">Pune, India</span><span class="archive-only">Selected work <b></b> 01–03</span>
+          <a href="#work" class="scroll-label"><span class="bench-only">Scroll to tune</span><span class="archive-only">Scroll to browse</span> ↓</a>
+          <div class="counter bench-only"><div class="steps"><button aria-label="Select AI Job Copilot" data-key="0"></button><button aria-label="Select Payment Integration" data-key="1"></button><button aria-label="Select Finance Tracker" data-key="2"></button></div><span data-number>01</span> / 03</div>
+          <a class="archive-only" href="#work">Index view ☰</a>
         </div>
+        <button class="hint bench-only" type="button" aria-label="Open selected project"><span>01–03</span> Select project <i></i> Open case study ↗</button>
+        <p class="sr" aria-live="polite" data-live></p>
       </section>
-
-      <div class="wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
-          <path d="M0,20 C240,60 480,0 720,30 C960,60 1200,10 1440,40 L1440,60 L0,60 Z" fill="rgba(46,196,182,0.06)" />
-          <path d="M0,35 C360,10 720,50 1080,25 C1260,15 1380,35 1440,30 L1440,60 L0,60 Z" fill="rgba(46,196,182,0.04)" />
-        </svg>
-      </div>
-
-      <section class="quick-scan" aria-label="Recruiter quick scan">
-        <div class="container scan-row" data-reveal data-stagger>
-          <div>
-            <span>Primary direction</span>
-            <strong>Java backend</strong>
-          </div>
-          <div>
-            <span>Also useful for</span>
-            <strong>Full-stack + QA</strong>
-          </div>
-          <div>
-            <span>Strongest evidence</span>
-            <strong>AI Job Copilot</strong>
-          </div>
-          <div>
-            <span>Availability</span>
-            <strong>Actively seeking</strong>
-          </div>
-        </div>
-      </section>
-
-      <div class="wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
-          <path d="M0,30 C200,55 400,5 600,35 C800,55 1000,10 1200,40 C1350,50 1420,30 1440,25 L1440,60 L0,60 Z" fill="rgba(46,196,182,0.05)" />
-        </svg>
-      </div>
-
-      <div class="chapter-divider" aria-hidden="true">
-        <span class="line"></span>
-        <span class="chapter-label">Selected Work</span>
-        <span class="line"></span>
-      </div>
-
-      <section
-        class="section work-section"
-        id="work"
-        aria-labelledby="work-title"
-      >
-        <div class="container section-intro" data-reveal>
-          <p class="note-label">Selected work</p>
-          <h2 id="work-title">
-            Projects presented as systems, decisions and checks.
-          </h2>
-          <p>
-            AI Job Copilot is the lead case study because it shows the widest
-            range: Java backend, authentication, data storage, frontend
-            workflow, deployment and verification.
-          </p>
-        </div>
-
-        <article
-          class="case-study case-feature"
-          aria-labelledby="copilot-title"
-          data-reveal
-        >
-          <div class="container case-grid">
-            <div class="case-copy">
-              <p class="project-kind">
-                Featured case study / Full-stack job-search platform
-              </p>
-              <h3 id="copilot-title">AI Job Copilot</h3>
-              <p class="case-lead">
-                A full-stack platform for managing resumes, comparing them with
-                job descriptions, generating application material, practising
-                interviews and tracking job applications.
-              </p>
-              <div class="link-row">
-                <a
-                  class="button button-primary"
-                  href="https://ai-job-copilot-frontend.onrender.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Open live app</a
-                >
-                <a
-                  class="button button-secondary"
-                  href="https://github.com/shivrajks/ai-job-copilot"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >View source</a
-                >
-              </div>
-            </div>
-
-            <aside class="quick-card" aria-labelledby="copilot-scan-title">
-              <h4 id="copilot-scan-title">Quick scan</h4>
-              <dl>
-                <div>
-                  <dt>Role</dt>
-                  <dd>Full-stack Java developer</dd>
-                </div>
-                <div>
-                  <dt>Backend</dt>
-                  <dd>Java 21, Spring Boot, Security, JWT</dd>
-                </div>
-                <div>
-                  <dt>Data</dt>
-                  <dd>PostgreSQL, Redis, Neon, Upstash</dd>
-                </div>
-                <div>
-                  <dt>Frontend</dt>
-                  <dd>Next.js, React, TypeScript, Zustand</dd>
-                </div>
-                <div>
-                  <dt>Status</dt>
-                  <dd>Live on Render; free tier may wake slowly</dd>
-                </div>
-              </dl>
-            </aside>
-
-            <div class="narrative-strip">
-              <div>
-                <span>01</span><strong>Problem</strong>
-                <p>
-                  Job seekers often split resumes, job descriptions, interview
-                  practice and application tracking across separate tools.
-                </p>
-              </div>
-              <div>
-                <span>02</span><strong>Product</strong>
-                <p>
-                  One workflow connects resume upload, ATS-style matching,
-                  tailoring, cover letters, interviews and applications.
-                </p>
-              </div>
-              <div>
-                <span>03</span><strong>Architecture</strong>
-                <p>
-                  Next.js frontend talks to Spring Boot APIs backed by
-                  PostgreSQL, Redis and protected user-owned records.
-                </p>
-              </div>
-              <div>
-                <span>04</span><strong>Verification</strong>
-                <p>
-                  Backend tests completed successfully; frontend lint,
-                  type-check and production build were verified in the project
-                  README.
-                </p>
-              </div>
-            </div>
-
-            <div class="case-details">
-              <details open>
-                <summary>Backend engineering</summary>
-                <p>
-                  Authentication uses access and refresh tokens, password
-                  hashing, logout flows and ownership checks so user records
-                  stay separated. Resume upload supports PDF and DOCX parsing,
-                  then connects parsed information to job-description analysis
-                  and application records.
-                </p>
-              </details>
-              <details>
-                <summary>Frontend experience</summary>
-                <p>
-                  The dashboard gives users places to manage resumes, jobs, ATS
-                  reports, interview preparation, analytics and application
-                  stages with responsive views and clear empty states.
-                </p>
-              </details>
-              <details>
-                <summary>Testing and deployment</summary>
-                <p>
-                  The public project documentation reports a completed backend
-                  test suite, frontend linting, type-checking and production
-                  build checks. The application is deployed with Render, Neon
-                  and Upstash.
-                </p>
-              </details>
-              <details>
-                <summary>Screenshot status</summary>
-                <p>
-                  No sanitized AI Job Copilot screenshots exist in this
-                  portfolio repository yet. Reserved path:
-                  <code>assets/projects/ai-job-copilot/</code>.
-                </p>
-              </details>
-            </div>
-          </div>
+      <div class="projects" id="work">
+        <article id="copilot" data-project="0">
+          <p class="role"><i></i>01 / Full-stack platform</p>
+          <h2>AI Job<br>Copilot</h2>
+          <p>Compare a resume with a job description, prepare for interviews and track applications in one workspace.</p>
+          <ul><li>Java 21</li><li>Spring Boot</li><li>Next.js</li><li>PostgreSQL</li><li>Redis</li></ul>
+          <div class="action-row"><button class="cta" data-open="0">Case study <span>↗</span></button><a href="https://ai-job-copilot-frontend.onrender.com" rel="noopener" target="_blank">Live app ↗</a><a href="https://github.com/shivrajks/ai-job-copilot" rel="noopener" target="_blank">Source ↗</a></div>
         </article>
-
-        <div class="container secondary-work">
-          <article
-            class="case-study compact-case"
-            aria-labelledby="payment-title"
-            data-reveal
-          >
-            <div>
-              <p class="project-kind">Backend workflow / Payment states</p>
-              <h3 id="payment-title">Payment Integration System</h3>
-              <p>
-                A Spring Boot payment workflow with validation, processing, a
-                Stripe-style checkout provider, webhook-style status updates and
-                API testing through a React dashboard.
-              </p>
-            </div>
-            <ol class="flow-list" aria-label="Payment architecture sequence">
-              <li><span>Request</span> Validate payload and card details.</li>
-              <li><span>Process</span> Create and store a payment record.</li>
-              <li>
-                <span>Checkout</span> Generate a simulated checkout session.
-              </li>
-              <li>
-                <span>Confirm</span> Update state through webhook-style
-                endpoints.
-              </li>
-            </ol>
-            <div class="link-row">
-              <a
-                class="button button-secondary"
-                href="https://github.com/shivrajks/payment-integration-system"
-                target="_blank"
-                rel="noopener noreferrer"
-                >View GitHub</a
-              >
-            </div>
-          </article>
-
-          <article
-            class="case-study compact-case finance-case"
-            aria-labelledby="finance-title"
-            data-reveal
-          >
-            <div>
-              <p class="project-kind">Database system / Oracle SQL</p>
-              <h3 id="finance-title">Personal Finance &amp; Expense Tracker</h3>
-              <p>
-                An Oracle SQL financial tracking system with users, categories,
-                transactions, budgets, savings goals, triggers, procedures,
-                views and monthly analysis.
-              </p>
-            </div>
-            <ul class="evidence-list">
-              <li>
-                Models income, expenses, categories and budgets as related
-                records.
-              </li>
-              <li>
-                Uses sequences, triggers and stored procedures for database
-                behavior.
-              </li>
-              <li>Includes budget alerts and monthly analysis queries.</li>
-            </ul>
-            <p class="asset-note">
-              Included as supporting evidence until a public repository or
-              screenshots are supplied.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <div class="wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
-          <path d="M0,25 C180,5 360,45 540,20 C720,0 900,40 1080,15 C1260,0 1380,30 1440,20 L1440,60 L0,60 Z" fill="rgba(123,44,191,0.04)" />
-        </svg>
+        <article id="payments" data-project="1">
+          <p class="role"><i></i>02 / Payment workflows</p>
+          <h2>Payment<br>Integration</h2>
+          <p>A simulated checkout system that makes each step of a payment visible, from validation to confirmation.</p>
+          <ul><li>Java</li><li>Spring Boot</li><li>React</li><li>TypeScript</li><li>REST APIs</li></ul>
+          <div class="action-row"><button class="cta" data-open="1">Case study <span>↗</span></button><a href="https://github.com/shivrajks/payment-integration-system" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article id="finance" data-project="2">
+          <p class="role"><i></i>03 / Database design</p>
+          <h2>Finance<br>Tracker</h2>
+          <p>A relational ledger for personal finances. Transactions feed monthly summaries, budget alerts and savings goals.</p>
+          <ul><li>Oracle SQL</li><li>PL/SQL</li><li>Triggers</li><li>Stored procedures</li></ul>
+          <div class="action-row"><button class="cta" data-open="2">Case study <span>↗</span></button><a href="#about">About me ↓</a></div>
+        </article>
       </div>
-
-      <div class="chapter-divider" aria-hidden="true">
-        <span class="line"></span>
-        <span class="chapter-label">Verification</span>
-        <span class="line"></span>
-      </div>
-
-      <section
-        class="section quality-section"
-        id="quality"
-        aria-labelledby="quality-title"
-      >
-        <div class="container quality-grid">
-          <div class="section-intro" data-reveal>
-            <p class="note-label">How I verify my work</p>
-            <h2 id="quality-title">
-              Testing is part of the build, not a separate personality.
-            </h2>
-            <p>
-              Shivraj’s QA practice is useful because it changes how he writes
-              software: expected behavior is named early, failures are
-              reproduced clearly, and checks stay close to the workflow.
-            </p>
-          </div>
-
-          <div class="view-switcher" data-reveal>
-            <div
-              class="switch-controls"
-              aria-label="Build and test view"
-            >
-              <button
-                type="button"
-                aria-pressed="true"
-                data-view-tab="build"
-              >
-                Build view
-              </button>
-              <button
-                type="button"
-                aria-pressed="false"
-                data-view-tab="test"
-              >
-                Test view
-              </button>
-            </div>
-            <div
-              class="switch-panel is-active"
-              data-view-panel="build"
-            >
-              <h3>Create a protected resume resource</h3>
-              <ul>
-                <li>Validate file type and request data.</li>
-                <li>Attach the resume to the authenticated user.</li>
-                <li>Parse PDF or DOCX content before analysis.</li>
-                <li>Return clear success and failure states to the UI.</li>
-              </ul>
-            </div>
-            <div
-              class="switch-panel"
-              data-view-panel="test"
-              hidden
-            >
-              <h3>Verify the behavior</h3>
-              <ul>
-                <li>Reject unsupported files and empty uploads.</li>
-                <li>Confirm one user cannot access another user’s resume.</li>
-                <li>Check parsed fields against expected content.</li>
-                <li>
-                  Run backend tests, frontend type-check and production build.
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="section proof-section"
-        id="proof"
-        aria-labelledby="proof-title"
-      >
-        <div class="container section-intro" data-reveal>
-          <p class="note-label">Proof</p>
-          <h2 id="proof-title">Checked for speed, access and small screens.</h2>
-          <p>
-            Current portfolio checks are visible here so recruiters can scan the
-            quality work instead of guessing.
-          </p>
-        </div>
-        <div class="container proof-grid" data-reveal data-stagger>
-          <article class="proof-card">
-            <span>Lighthouse</span>
-            <strong>95+</strong>
-            <p>Performance, accessibility, best practices and SEO (local).</p>
-          </article>
-          <article class="proof-card">
-            <span>Validation</span>
-            <strong>HTML + JS</strong>
-            <p><code>node --check</code> passes. Re-run HTML validator before deploy.</p>
-          </article>
-          <article class="proof-card">
-            <span>Responsive</span>
-            <strong>8 viewports</strong>
-            <p>Desktop, tablet and mobile checked in Chrome.</p>
-          </article>
-          <article class="proof-card">
-            <span>Interaction</span>
-            <strong>Keyboard ready</strong>
-            <p>Focus states, menu open/close and Escape behavior verified.</p>
-          </article>
-          <article class="proof-card">
-            <span>Motion</span>
-            <strong>Reduced motion</strong>
-            <p>Reveal effects are disabled when users prefer less motion.</p>
-          </article>
-          <article class="proof-card">
-            <span>Links</span>
-            <strong>Local assets</strong>
-            <p>Styles, scripts, favicon and resume links return successfully.</p>
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="section capabilities-section"
-        id="capabilities"
-        aria-labelledby="capabilities-title"
-      >
-        <div class="container section-intro" data-reveal>
-          <p class="note-label">Capabilities</p>
-          <h2 id="capabilities-title">Skills grouped by responsibility.</h2>
-        </div>
-        <div class="container capability-grid" data-reveal data-stagger>
-          <section aria-labelledby="build-title">
-            <h3 id="build-title">Build</h3>
-            <p>Java, Spring Boot, REST APIs, React, Next.js, TypeScript</p>
-          </section>
-          <section aria-labelledby="store-title">
-            <h3 id="store-title">Store</h3>
-            <p>
-              PostgreSQL, Oracle SQL, MySQL, Redis, schema design, SQL
-              procedures
-            </p>
-          </section>
-          <section aria-labelledby="verify-title">
-            <h3 id="verify-title">Verify</h3>
-            <p>
-              Selenium WebDriver, TestNG, Postman, manual testing, API testing,
-              regression checks
-            </p>
-          </section>
-          <section aria-labelledby="ship-title">
-            <h3 id="ship-title">Ship</h3>
-            <p>Git, GitHub, Docker, Render, Vercel, Neon, Upstash</p>
-          </section>
-        </div>
-      </section>
-
-      <div class="wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
-          <path d="M0,30 C360,5 720,50 1080,20 C1260,10 1380,35 1440,28 L1440,60 L0,60 Z" fill="rgba(255,183,3,0.04)" />
-        </svg>
-      </div>
-
-      <section
-        class="section about-section"
-        id="about"
-        aria-labelledby="about-title"
-      >
-        <div class="container about-grid">
-          <div class="section-intro" data-reveal>
-            <p class="note-label">About</p>
-            <h2 id="about-title">
-              A fresher engineer with backend direction and testing habits.
-            </h2>
-          </div>
-          <div class="about-copy" data-reveal>
-            <p>
-              Shivraj is based in Pune and completed a Bachelor of Computer
-              Science. His main direction is Java backend engineering, with
-              practical work across frontend interfaces, databases and testing
-              workflows.
-            </p>
-            <p>
-              Testing practice influences how he builds: he thinks in request
-              paths, expected results, ownership boundaries, reproducible
-              defects and checks that make behavior easier to review.
-            </p>
-            <p>
-              He is actively seeking entry-level opportunities in Java backend
-              development, full-stack development, QA automation and software
-              testing.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="section journey-section"
-        id="journey"
-        aria-labelledby="journey-title"
-      >
-        <div class="container section-intro" data-reveal>
-          <p class="note-label">Journey</p>
-          <h2 id="journey-title">Learning path and project evidence.</h2>
-        </div>
-        <div class="container journey-list" data-reveal data-stagger>
-          <article>
-            <time datetime="2022">2022 - 2025</time>
-            <h3>Bachelor of Computer Science</h3>
-            <p>Vivekanand College. CGPA: 7.67.</p>
-          </article>
-          <article>
-            <time>Testing practice</time>
-            <h3>Manual, API and automation checks</h3>
-            <p>
-              Practised test-case writing, expected versus actual results,
-              defect reproduction, Postman API checks, Selenium WebDriver and
-              TestNG basics.
-            </p>
-          </article>
-          <article>
-            <time>Project work</time>
-            <h3>Backend, database and full-stack systems</h3>
-            <p>
-              Built payment workflow, Oracle SQL finance tracker and AI Job
-              Copilot with Java, Spring Boot, frontend workflows, databases and
-              deployment tooling.
-            </p>
-          </article>
-          <article>
-            <time>Now</time>
-            <h3>Entry-level role search</h3>
-            <p>
-              Looking for teams where backend implementation and software
-              quality both matter.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section
-        class="section resume-section"
-        id="resume"
-        aria-labelledby="resume-title"
-      >
-        <div class="container resume-grid">
-          <div class="section-intro" data-reveal>
-            <p class="note-label">Resume</p>
-            <h2 id="resume-title">Resume PDF ready for recruiters.</h2>
-            <p>
-              Download the current PDF resume, or open the Markdown source used
-              to keep the portfolio copy aligned.
-            </p>
-            <div class="link-row">
-              <a class="button button-primary" href="assets/Resume.pdf" download
-                >Download resume PDF</a
-              >
-              <a
-                class="button button-secondary"
-                href="content/Shivraj-Sonwane-Resume.md"
-                >Open resume source</a
-              >
-            </div>
-          </div>
-          <aside class="resume-preview" data-reveal aria-label="Resume preview">
-            <h3>Resume preview</h3>
-            <dl>
-              <div>
-                <dt>Target roles</dt>
-                <dd>
-                  Java backend, full-stack, QA automation, software testing
-                </dd>
-              </div>
-              <div>
-                <dt>Education</dt>
-                <dd>Bachelor of Computer Science, Vivekanand College</dd>
-              </div>
-              <div>
-                <dt>Project highlights</dt>
-                <dd>
-                  AI Job Copilot, Payment Integration System, Oracle SQL finance
-                  tracker
-                </dd>
-              </div>
-              <div>
-                <dt>Primary skills</dt>
-                <dd>
-                  Java, Spring Boot, REST APIs, SQL, React, Postman, Selenium
-                </dd>
-              </div>
-            </dl>
-          </aside>
-        </div>
-      </section>
-
-      <section
-        class="section contact-section"
-        id="contact"
-        aria-labelledby="contact-title"
-      >
-        <div class="container contact-grid" data-reveal>
-          <div>
-            <p class="note-label">Contact</p>
-            <h2 id="contact-title">Let’s build something dependable.</h2>
-            <p>
-              Open to Java backend, full-stack, QA automation and
-              software-testing opportunities.
-            </p>
-            <div class="hero-actions">
-              <a
-                class="button button-primary"
-                href="mailto:sonawaneshivrajk@gmail.com?subject=Entry-level%20software%20role%20for%20Shivraj%20Sonwane"
-                >Email Shivraj</a
-              >
-              <button
-                class="button button-secondary"
-                type="button"
-                data-copy-email="sonawaneshivrajk@gmail.com"
-              >
-                Copy email
-              </button>
-            </div>
-            <p class="copy-status" data-copy-status aria-live="polite"></p>
-          </div>
-          <address class="contact-list">
-            <a href="mailto:sonawaneshivrajk@gmail.com"
-              ><span>Email</span><strong>sonawaneshivrajk@gmail.com</strong></a
-            >
-            <a
-              href="https://github.com/shivrajks"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><span>GitHub</span><strong>github.com/shivrajks</strong></a
-            >
-            <a
-              href="https://www.linkedin.com/in/shivraj-sonawane-9437882aa/"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><span>LinkedIn</span
-              ><strong>shivraj-sonawane-9437882aa</strong></a
-            >
-            <p>
-              <span>Location</span><strong>Pune, Maharashtra, India</strong>
-            </p>
-          </address>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-row">
-        <p>
-          &copy; <span id="year">2026</span> Shivraj Sonwane. Static HTML, CSS
-          and JavaScript.
-        </p>
-        <a href="#home">Back to top</a>
-      </div>
-    </footer>
-
-    <!-- Floating gold berry particles -->
-    <div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0;">
-      <span class="berry-particle" style="left:10%;--dur:18s;--delay:0s;"></span>
-      <span class="berry-particle" style="left:25%;--dur:22s;--delay:3s;"></span>
-      <span class="berry-particle" style="left:45%;--dur:16s;--delay:6s;"></span>
-      <span class="berry-particle" style="left:65%;--dur:20s;--delay:2s;"></span>
-      <span class="berry-particle" style="left:80%;--dur:24s;--delay:8s;"></span>
-      <span class="berry-particle" style="left:92%;--dur:19s;--delay:5s;"></span>
     </div>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="js/scene.js"></script>
-    <script src="js/main.js"></script>
-  </body>
+    <section id="about">
+      <div class="about-grid">
+        <div><p class="role"><i></i>About / Pune, India</p><h2>Shivraj<br>Sonwane</h2></div>
+        <div class="bio"><p>I’m a software engineer focused on Java backends. I like tracing a request from the interface through the API to the database, then testing what happens when it goes wrong.</p>
+          <dl><div><dt>Education</dt><dd>B.Sc. Computer Science<br>Vivekanand College, 2022–2025</dd></div><div><dt>Testing</dt><dd>Postman, Selenium WebDriver, TestNG</dd></div><div><dt>Delivery</dt><dd>Git, Docker, Render, Vercel</dd></div></dl>
+          <a href="assets/Resume.pdf" class="cta" download>Download resume ↓</a>
+        </div>
+      </div>
+      <footer id="contact"><p class="role"><i></i>Open to entry-level roles</p><a class="email" href="mailto:sonawaneshivrajk@gmail.com"><span>sonawaneshivrajk@gmail.com</span> ↗</a>
+        <div class="footer-row"><button id="copy">Copy email</button><a href="https://github.com/shivrajks" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/shivraj-sonawane-9437882aa/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="#home">Back to top ↑</a></div>
+      </footer>
+    </section>
+  </main>
+  <dialog aria-labelledby="case-heading">
+    <div class="dialog-top"><p class="role"><i></i><span id="case-index"></span></p><button id="close" aria-label="Close case study">×</button></div>
+    <h2 id="case-heading"></h2><div id="details"></div>
+    <button class="cta" id="next">Next project →</button>
+  </dialog>
+  <template id="case-0"><h3>One candidate, many applications</h3><p>Each application needs a resume, a role description and a record of what happened next. AI Job Copilot keeps these pieces together, from PDF or DOCX upload to interview preparation.</p><h3>How a request travels</h3><p>Next.js sends a request to Spring Boot. Spring Security checks the token, and ownership checks keep one user’s records separate from another’s. PostgreSQL stores the records and Redis supports caching.</p><h3>Deployment</h3><p>The app runs on Render with Neon and Upstash. The first visit may take a moment while the service wakes up.</p></template>
+  <template id="case-1"><h3>Following the payment state</h3><p>The React dashboard submits a payment request and displays the response. The backend separates validation, transaction processing and checkout into individual services.</p><h3>Checkout and confirmation</h3><p>The service creates a payment record and a simulated checkout session. A webhook-style update changes the stored payment state, which the dashboard can then display.</p><h3>Testing the workflow</h3><p>The dashboard exposes transaction states, API responses and service health so the checkout flow can be inspected without moving real money.</p></template>
+  <template id="case-2"><h3>From a transaction to a monthly report</h3><p>The Oracle database relates each transaction to a user and category, so a monthly breakdown can be calculated from individual entries.</p><h3>Inside the database</h3><p>Sequences assign identifiers. Triggers and stored procedures handle repeatable operations, while views collect related records for analysis.</p><h3>Budget checks</h3><p>Monthly queries compare spending with category budgets and surface alerts. Savings goals are tracked alongside the ledger.</p></template>
+</body>
 </html>
