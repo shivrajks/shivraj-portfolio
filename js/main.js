@@ -44,11 +44,7 @@
   function scroll() {
     frame = 0;
     const y = scrollY;
-    const fade = Math.min(1, Math.max(0, y / (anchors[1] * 0.11)));
-    if (fade < 1 || !controls.inert) {
-      controls.style.opacity = String(1 - fade);
-      controls.inert = fade === 1;
-    }
+    if (controls.hidden !== (y > 0)) controls.hidden = y > 0;
     let progress = 0;
     for (let i = 1; i < anchors.length; i++)
       if (y > anchors[i - 1])
