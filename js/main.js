@@ -13,6 +13,7 @@
     live = document.querySelector("[data-live]");
   const title = document.querySelector("h1"),
     intro = document.querySelector(".intro");
+  const controls = document.querySelector(".hero-bottom");
   let selected = 0,
     opened = 0,
     frame = 0,
@@ -21,7 +22,6 @@
   function select(index) {
     selected = index;
     studio?.select(index);
-    document.querySelector("[data-number]").textContent = "0" + (index + 1);
     document.querySelector(".scene-fallback span").textContent =
       "SS / 0" + (index + 1);
     document.querySelector(".hero-text .cta").href = "#" + projects[index].id;
@@ -44,6 +44,11 @@
   function scroll() {
     frame = 0;
     const y = scrollY;
+    const fade = Math.min(1, Math.max(0, y / (anchors[1] * 0.11)));
+    if (fade < 1 || !controls.inert) {
+      controls.style.opacity = String(1 - fade);
+      controls.inert = fade === 1;
+    }
     let progress = 0;
     for (let i = 1; i < anchors.length; i++)
       if (y > anchors[i - 1])
@@ -60,7 +65,6 @@
       if (active >= 0) select(active);
     }
     studio?.setScroll(progress);
-    document.querySelector(".hint").hidden = y > innerHeight * 0.18;
   }
   function layout() {
     if (root.dataset.view === "archive") {
@@ -108,7 +112,7 @@
     }),
   );
   window.addEventListener("popstate", mode);
-  document.querySelector(".hint").onclick = () => open(selected);
+  document.querySelector(".open-key").onclick = () => open(selected);
   addEventListener(
     "scroll",
     () => {

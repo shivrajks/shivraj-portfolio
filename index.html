@@ -12,12 +12,12 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/Inter-400-900.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <script>if(new URLSearchParams(location.search).get('view')==='archive')document.documentElement.dataset.view='archive'</script>
   <link rel="preload" href="assets/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
   <script defer src="js/vendor/three.min.js"></script>
   <script defer src="js/studio.js?v=3"></script>
-  <script defer src="js/main.js?v=3"></script>
+  <script defer src="js/main.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#work">Skip to projects</a>
@@ -42,12 +42,26 @@
           <a href="#work" class="cta">Explore work <span>↘</span></a>
         </div>
         <div class="hero-bottom">
-          <span class="bench-only">Pune, India</span><span class="archive-only">Selected work <b></b> 01–03</span>
-          <a href="#work" class="scroll-label"><span class="bench-only">Scroll to tune</span><span class="archive-only">Scroll to browse</span> ↓</a>
-          <div class="counter bench-only"><div class="steps"><button aria-label="Select AI Job Copilot" data-key="0"></button><button aria-label="Select Payment Integration" data-key="1"></button><button aria-label="Select Finance Tracker" data-key="2"></button></div><span data-number>01</span> / 03</div>
+          <span class="location bench-only">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+            Pune, India
+          </span>
+          <span class="archive-only">Selected work <b></b> 01–03</span>
+          <a href="#work" class="scroll-label archive-only">Scroll to browse ↓</a>
+          <a href="#work" class="scroll-label bench-only" aria-label="Scroll to projects">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+          </a>
+          <div class="steps bench-only" role="group" aria-label="Project controls">
+            <span>Select project</span>
+            <button aria-label="Select AI Job Copilot" data-key="0">01</button>
+            <button aria-label="Select Payment Integration" data-key="1">02</button>
+            <button aria-label="Select Finance Tracker" data-key="2">03</button>
+            <button class="open-key" aria-label="Open selected project" title="Open case study">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+            </button>
+          </div>
           <a class="archive-only" href="#work">Index view ☰</a>
         </div>
-        <button class="hint bench-only" type="button" aria-label="Open selected project"><span>01–03</span> Select project <i></i> Open case study ↗</button>
         <p class="sr" aria-live="polite" data-live></p>
       </section>
       <div class="projects" id="work">
